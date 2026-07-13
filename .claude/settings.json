@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(node smoke.mjs)",
+      "Bash(pkill -f \"node mock-server.mjs\")",
+      "Bash(pkill -f \"vite\")",
+      "Bash(pkill -f \"npm run dev\")",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:5173)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" http://localhost:3000)",
+      "Bash(npx prettier *)",
+      "Bash(rm -rf \"$HOME/vite_scaffold_tmp\"; echo done)"
+    ],
+    "additionalDirectories": [
+      "C:\\Users\\Kapil chaudhary\\vite_scaffold_tmp"
+    ]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm create *)",
+      "Bash(npx create-vite@latest --help)",
+      "Bash(rm -rf 'C:\\\\Users\\\\Kapil chaudhary/vite_scaffold_tmp')",
+      "Bash(mkdir -p 'C:\\\\Users\\\\Kapil chaudhary/vite_scaffold_tmp')",
+      "Read(//c/Users/Kapil chaudhary/**)",
+      "Bash(npx --yes create-vite@latest app --template react-ts --no-interactive --eslint)",
+      "Bash(ls -la \"$HOME/vite_scaffold_tmp/app\")",
+      "Read(//c/Users/Kapil chaudhary/vite_scaffold_tmp/app/**)"
+    ]
+  }
+}
